@@ -4,6 +4,9 @@ updates:
     directory: "/"
     schedule:
       interval: "monthly"
+    # Match yarn `npmMinimalAgeGate: 3w` (.yarnrc.yml): a newer version fails `yarn install`
+    cooldown:
+      default-days: 21
     assignees:
       - "Romakita"
     reviewers:
