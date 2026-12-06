@@ -160,13 +160,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@biomejs/js-api@npm:4.0.0":
-  version: 4.0.0
-  resolution: "@biomejs/js-api@npm:4.0.0"
+"@biomejs/js-api@npm:6.0.0":
+  version: 6.0.0
+  resolution: "@biomejs/js-api@npm:6.0.0"
   peerDependencies:
-    "@biomejs/wasm-bundler": ^2.3.0
-    "@biomejs/wasm-nodejs": ^2.3.0
-    "@biomejs/wasm-web": ^2.3.0
+    "@biomejs/wasm-bundler": ^2.5.0
+    "@biomejs/wasm-nodejs": ^2.5.0
+    "@biomejs/wasm-web": ^2.5.0
   peerDependenciesMeta:
     "@biomejs/wasm-bundler":
       optional: true
@@ -174,14 +174,14 @@ __metadata:
       optional: true
     "@biomejs/wasm-web":
       optional: true
-  checksum: 10/dbfb2d2fcd1877d81c6275b3e1928db8af0c48273bb38c5a1e99b9be325e07fdeb439fce4795989925c58323b4df2fc7091038ab618699fab687dbf648d6d8db
+  checksum: 10/6ec5fd3187ff4f5e2141b01d503cbf3d5eacf70e90acbe3737fb18ff63b850145a0fd9eb2d5bd241ef3c6d35803ba083d3268174017c38dd491e160757f4fd6e
   languageName: node
   linkType: hard
 
-"@biomejs/wasm-nodejs@npm:2.4.16":
-  version: 2.4.16
-  resolution: "@biomejs/wasm-nodejs@npm:2.4.16"
-  checksum: 10/014ca82bf80386dbd2542a3832b197739ebd3d03d291b0a6eb71e1fe76e075a27e7289d85af05f9652d8c12b9eaeabcfef4f6e5d2c4d7db59d77bfe5d76bff7e
+"@biomejs/wasm-nodejs@npm:2.5.2":
+  version: 2.5.2
+  resolution: "@biomejs/wasm-nodejs@npm:2.5.2"
+  checksum: 10/dc97eed9c09c405a9e6d606443333ad3a8b95ac238ca8cdb5907d5878270f9c321c5898798baafa3ed3a8d8386ce1ea3515f97f8386e5fa3e417f1d9b9575094
   languageName: node
   linkType: hard
 
@@ -3394,7 +3394,7 @@ __metadata:
     "@tsed/typescript": "workspace:*"
     change-case: "npm:5.4.4"
     cross-env: "npm:7.0.3"
-    swagger-typescript-api: "npm:13.12.2"
+    swagger-typescript-api: "npm:13.14.0"
     tslib: "npm:2.7.0"
     typescript: "npm:6.0.3"
     vitest: "npm:4.1.11"
@@ -6910,7 +6910,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"dayjs@npm:^1.11.20":
+"dayjs@npm:^1.11.21":
   version: 1.11.23
   resolution: "dayjs@npm:1.11.23"
   checksum: 10/61d29544ca1553369f75541b5abf9c1bb6a978991498923a2d5721c9df3eca513b2c15ff5534de6930dc553de5d6f2b8f8047149f3528df906b21f51df637463
@@ -7208,7 +7208,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"dompurify@npm:^3.4.1":
+"dompurify@npm:^3.4.11":
   version: 3.4.18
   resolution: "dompurify@npm:3.4.18"
   dependencies:
@@ -7527,17 +7527,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"es-toolkit@npm:^1.47.0":
-  version: 1.52.0
-  resolution: "es-toolkit@npm:1.52.0"
+"es-toolkit@npm:^1.49.0":
+  version: 1.53.2
+  resolution: "es-toolkit@npm:1.53.2"
   dependenciesMeta:
-    "@trivago/prettier-plugin-sort-imports@4.3.0":
-      unplugged: true
-    prettier-plugin-sort-re-exports@0.0.1:
-      unplugged: true
     vitepress-plugin-sandpack@1.1.4:
       unplugged: true
-  checksum: 10/d36768a16c17cedc3255c108176a8472d56b3b7e51d909c22905fb9ba163296d058ad17a82d6e65883d5aa65aedf8c268c1b31d7979353968e030c9d104b15c0
+  checksum: 10/a97323e731b1dfeb153674920134fb1ba0dd16d4981bd79823f0fcae372951f910a5f8bc2a6ac8f515e8525f462ed716c100b629276323005aa3e83243d87cc2
   languageName: node
   linkType: hard
 
@@ -12355,7 +12351,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"nanoid@npm:^5.1.11, nanoid@npm:^5.1.7":
+"nanoid@npm:^5.1.15, nanoid@npm:^5.1.16":
   version: 5.1.16
   resolution: "nanoid@npm:5.1.16"
   bin:
@@ -16653,30 +16649,30 @@ __metadata:
   languageName: node
   linkType: hard
 
-"swagger-typescript-api@npm:13.12.2":
-  version: 13.12.2
-  resolution: "swagger-typescript-api@npm:13.12.2"
+"swagger-typescript-api@npm:13.14.0":
+  version: 13.14.0
+  resolution: "swagger-typescript-api@npm:13.14.0"
   dependencies:
     "@apidevtools/swagger-parser": "npm:12.1.0"
-    "@biomejs/js-api": "npm:4.0.0"
-    "@biomejs/wasm-nodejs": "npm:2.4.16"
+    "@biomejs/js-api": "npm:6.0.0"
+    "@biomejs/wasm-nodejs": "npm:2.5.2"
     "@types/swagger-schema-official": "npm:^2.0.25"
     c12: "npm:^3.3.4"
     citty: "npm:^0.2.2"
     consola: "npm:^3.4.2"
-    es-toolkit: "npm:^1.47.0"
+    es-toolkit: "npm:^1.49.0"
     eta: "npm:^3.5.0"
-    nanoid: "npm:^5.1.11"
+    nanoid: "npm:^5.1.16"
     openapi-types: "npm:^12.1.3"
     swagger-schema-official: "npm:2.0.0-bab6bed"
     swagger2openapi: "npm:^7.0.8"
     type-fest: "npm:^5.7.0"
     typescript: "npm:^6.0.3"
     yaml: "npm:^2.9.0"
-    yummies: "npm:7.19.4"
+    yummies: "npm:7.20.1"
   bin:
     swagger-typescript-api: dist/cli.mjs
-  checksum: 10/5b3efb949e2e045fbdc0238ab96fe02cd144087e2ec645fdf35a5f4e2019ea361b26dc71caaa323e0711530d965324e372aa1ede56427223ccac9170fe42dd96
+  checksum: 10/47932d22ed8918fa7d253be53a6980ba150a3c148a52a901716b060f3a547dc4ecb6c030ad6107a9834f4c39b422a82710e1067410eb7f5af98e5255f14cf98f
   languageName: node
   linkType: hard
 
@@ -16717,10 +16713,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"tailwind-merge@npm:^3.5.0":
-  version: 3.6.0
-  resolution: "tailwind-merge@npm:3.6.0"
-  checksum: 10/1da88698b6d878c391ab83064346e4b5b038d1b519d90825044df4b096971522c12253c7d6ab586c9da04e2039ba46573696138ea3d19c685d3c236f1f892899
+"tailwind-merge@npm:^3.6.0":
+  version: 3.7.0
+  resolution: "tailwind-merge@npm:3.7.0"
+  checksum: 10/94414ca5c75a26ef42f00fdbe8388eebb16659fe5505ab019ac6ba40a5f97d02b330b1e1c16bb1de5b65ae533d640d7956d5f6247a7f2f56019173315be40163
   languageName: node
   linkType: hard
 
@@ -18408,16 +18404,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"yummies@npm:7.19.4":
-  version: 7.19.4
-  resolution: "yummies@npm:7.19.4"
+"yummies@npm:7.20.1":
+  version: 7.20.1
+  resolution: "yummies@npm:7.20.1"
   dependencies:
     class-variance-authority: "npm:^0.7.1"
     clsx: "npm:^2.1.1"
-    dayjs: "npm:^1.11.20"
-    dompurify: "npm:^3.4.1"
-    nanoid: "npm:^5.1.7"
-    tailwind-merge: "npm:^3.5.0"
+    dayjs: "npm:^1.11.21"
+    dompurify: "npm:^3.4.11"
+    nanoid: "npm:^5.1.15"
+    tailwind-merge: "npm:^3.6.0"
   peerDependencies:
     mobx: ^6.12.4
     react: ^18 || ^19
@@ -18426,7 +18422,7 @@ __metadata:
       optional: true
     react:
       optional: true
-  checksum: 10/b0135a590f02334612364c1bec0cfe8ad1cd8dca6ea24eb7f856a6f17b4aadd5122060e4e972611a73276b65d7499cf9fc8788e5b05ca35af0e2656edbdc027f
+  checksum: 10/2c9221bb0d30326a35e3d566a41b4f2c02e02bc0e78d685b138ce75502b31dc68df2a67bf46ed135463254019714dd6730c9dfa1ef89e56748c9067030a9ca36
   languageName: node
   linkType: hard
 
