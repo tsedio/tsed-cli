@@ -21,9 +21,14 @@ function dockerHeader() {
 }
 
 function dockerDevTools() {
-  return `RUN apk update && apk add build-base git curl
+  return `RUN apt-get update && apt-get install -y --no-install-recommends build-essential git curl ca-certificates && rm -rf /var/lib/apt/lists/*
 RUN npm install -g pm2
 `;
+}
+
+// git is needed by dependencies installed from GitHub, like uWebSockets.js for fulmine.js
+function dockerGit() {
+  return `RUN apt-get update && apt-get install -y --no-install-recommends git ca-certificates && rm -rf /var/lib/apt/lists/*`;
 }
 
 function dockerBody() {
@@ -45,10 +50,12 @@ defineTemplate({
   render() {
     return `${dockerHeader()}
 
-ARG NODE_VERSION=20.11.0
+ARG NODE_VERSION=24
 
-FROM node:\${NODE_VERSION}-alpine AS build
+FROM node:\${NODE_VERSION}-trixie-slim AS build
 WORKDIR /opt
+
+${dockerGit()}
 
 COPY package.json yarn.lock tsconfig.json tsconfig.base.json tsconfig.node.json tsconfig.spec.json .barrels.json .swcrc ./
 
@@ -58,7 +65,7 @@ COPY ./src ./src
 
 RUN yarn build
 
-FROM node:\${NODE_VERSION}-alpine AS runtime
+FROM node:\${NODE_VERSION}-trixie-slim AS runtime
 ENV WORKDIR /opt
 WORKDIR $WORKDIR
 
@@ -85,10 +92,12 @@ defineTemplate({
   render() {
     return `${dockerHeader()}
 
-ARG NODE_VERSION=20.11.0
+ARG NODE_VERSION=24
 
-FROM node:\${NODE_VERSION}-alpine AS build
+FROM node:\${NODE_VERSION}-trixie-slim AS build
 WORKDIR /opt
+
+${dockerGit()}
 
 COPY package.json yarn.lock tsconfig.json tsconfig.base.json tsconfig.node.json tsconfig.spec.json .barrels.json .swcrc ./
 
@@ -99,7 +108,7 @@ COPY ./src ./src
 
 RUN yarn build
 
-FROM node:\${NODE_VERSION}-alpine AS runtime
+FROM node:\${NODE_VERSION}-trixie-slim AS runtime
 ENV WORKDIR /opt
 WORKDIR $WORKDIR
 
@@ -129,10 +138,12 @@ defineTemplate({
   render() {
     return `${dockerHeader()}
 
-ARG NODE_VERSION=20.11.0
+ARG NODE_VERSION=24
 
-FROM node:\${NODE_VERSION}-alpine AS build
+FROM node:\${NODE_VERSION}-trixie-slim AS build
 WORKDIR /opt
+
+${dockerGit()}
 
 COPY package.json package-lock.json tsconfig.json tsconfig.base.json tsconfig.node.json tsconfig.spec.json .barrels.json .swcrc ./
 
@@ -142,7 +153,7 @@ COPY ./src ./src
 
 RUN npm run build
 
-FROM node:\${NODE_VERSION}-alpine AS runtime
+FROM node:\${NODE_VERSION}-trixie-slim AS runtime
 ENV WORKDIR /opt
 WORKDIR $WORKDIR
 
@@ -169,10 +180,12 @@ defineTemplate({
   render() {
     return `${dockerHeader()}
 
-ARG NODE_VERSION=20.11.0
+ARG NODE_VERSION=24
 
-FROM node:\${NODE_VERSION}-alpine AS build
+FROM node:\${NODE_VERSION}-trixie-slim AS build
 WORKDIR /opt
+
+${dockerGit()}
 
 COPY package.json pnpm-lock.yaml tsconfig.json tsconfig.base.json tsconfig.node.json tsconfig.spec.json .barrels.json .swcrc ./
 
@@ -182,7 +195,7 @@ COPY ./src ./src
 
 RUN pnpm run build
 
-FROM node:\${NODE_VERSION}-alpine AS runtime
+FROM node:\${NODE_VERSION}-trixie-slim AS runtime
 ENV WORKDIR /opt
 WORKDIR $WORKDIR
 
